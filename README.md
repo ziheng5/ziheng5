@@ -1,6 +1,6 @@
 <img align="right" src="https://github-readme-stats.vercel.app/api?username=ziheng5&show_icons=true&theme=tokyonight" />
 
-### Coldrain 👋
+### Hi there! 👋
 
 - 简体中文(zh-cn) | [English(en-us)](/en-us-README.md)
 - 通信工程本科生
