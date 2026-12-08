@@ -8,3 +8,4 @@
 - 还可以在这些地方找到我：
 - [GitHub](https://github.com/ziheng5) | 
   [Bilibili](https://space.bilibili.com/3546747278198798) | 
+- 联系方式：zihengye02@gmail.com
