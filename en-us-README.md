@@ -7,5 +7,5 @@
 - You can still find me in these places:
 - [GitHub](https://github.com/ziheng5) | 
   [Bilibili](https://space.bilibili.com/3546747278198798) | 
-
+- Contact me: zihengye02@gmail.com
 
